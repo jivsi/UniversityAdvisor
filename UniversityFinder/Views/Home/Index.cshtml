@@ -1,0 +1,44 @@
+﻿@model SearchQuery
+
+@{
+    ViewData["Title"] = "Find Your Perfect University";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <h1 class="text-center mb-4">Find Your Perfect University</h1>
+            <p class="text-center lead">Search for universities by your desired profession and location</p>
+
+            <form asp-action="Search" method="post" class="search-form">
+                <div class="card shadow">
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label asp-for="Profession" class="form-label">What do you want to study?</label>
+                                    <input asp-for="Profession" class="form-control form-control-lg"
+                                           placeholder="e.g., Computer Science, Medicine, Business...">
+                                    <span asp-validation-for="Profession" class="text-danger"></span>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="form-group">
+                                    <label asp-for="Country" class="form-label">Preferred Country (Optional)</label>
+                                    <input asp-for="Country" class="form-control form-control-lg"
+                                           placeholder="e.g., USA, UK, Germany...">
+                                </div>
+                            </div>
+                            <div class="col-md-2">
+                                <div class="form-group">
+                                    <label class="form-label">&nbsp;</label>
+                                    <button type="submit" class="btn btn-primary btn-lg w-100">Search</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,62 @@
+﻿@model University
+
+<div class="container mt-4">
+    <h2>@Model.Name</h2>
+
+    <div class="row">
+        <div class="col-md-6">
+            <h4>Basic Information</h4>
+            <p><strong>Location:</strong> @Model.Location, @Model.Country</p>
+            <p><strong>Tuition Fee:</strong> $@Model.TuitionFee.ToString("N2")/year</p>
+            <p><strong>Estimated Living Cost:</strong> $@Model.EstimatedLivingCost.ToString("N2")/month</p>
+            <p><strong>Website:</strong> <a href="@Model.Website" target="_blank">@Model.Website</a></p>
+        </div>
+
+        <div class="col-md-6">
+            <h4>Programs Offered</h4>
+            <ul>
+                @foreach (var program in Model.Programs)
+                {
+                    <li>@program</li>
+                }
+            </ul>
+        </div>
+    </div>
+
+    <div class="mt-4">
+        <h4>Description</h4>
+        <p>@Model.Description</p>
+    </div>
+
+    <div class="mt-4">
+        <h4>AI Assistant</h4>
+        <div class="input-group">
+            <input type="text" id="questionInput" class="form-control" placeholder="Ask about this university...">
+            <div class="input-group-append">
+                <button class="btn btn-primary" onclick="askQuestion(@Model.Id)">Ask</button>
+            </div>
+        </div>
+        <div id="aiResponse" class="mt-2"></div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        async function askQuestion(universityId) {
+            const question = document.getElementById('questionInput').value;
+            if (!question) return;
+
+            const response = await fetch(`/University/AskQuestion?universityId=${universityId}&question=${encodeURIComponent(question)}`, {
+                method: 'POST'
+            });
+            const data = await response.json();
+            if (data.error) {
+                document.getElementById('aiResponse').innerHTML =
+                    `<div class="alert alert-danger">${data.error}</div>`;
+            } else {
+                document.getElementById('aiResponse').innerHTML =
+                    `<div class="alert alert-info"><strong>Q:</strong> ${question}<br><strong>A:</strong> ${data.answer}</div>`;
+            }
+        }
+    </script>
+}

@@ -1,0 +1,132 @@
+﻿@model List<University>
+
+@{
+    ViewData["Title"] = "Search Results";
+}
+
+<div class="container mt-4">
+    <h2>Search Results</h2>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info">
+            <h4>No universities found</h4>
+            <p>Try adjusting your search criteria or try a different profession.</p>
+        </div>
+    }
+    else
+    {
+        <p>Found @Model.Count universities matching your search.</p>
+
+        @foreach (var university in Model)
+        {
+            <div class="card mb-4 university-card shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">
+                        <a href="@Url.Action("Details", "University", new { id = university.Id })" class="text-decoration-none">
+                            @university.Name
+                        </a>
+                    </h5>
+                    <p class="card-text">
+                        <strong>📍 Location:</strong> @university.Location, @university.Country<br>
+                        <strong>💰 Annual Tuition:</strong> $@university.TuitionFee.ToString("N0")<br>
+                        <strong>🏠 Monthly Living Cost:</strong> $@university.EstimatedLivingCost.ToString("N0")<br>
+                        <strong>🎓 Programs:</strong> @string.Join(", ", university.Programs.Take(3))
+                        @if (university.Programs.Count > 3)
+                        {
+                            <text> and more...</text>
+                        }
+                    </p>
+
+                    <div class="btn-group" role="group">
+                        <button class="btn btn-outline-info btn-sm" onclick="getExpenseAnalysis(@university.Id)">
+                            💰 Get Expense Analysis
+                        </button>
+                        <a href="@university.Website" target="_blank" class="btn btn-outline-primary btn-sm">
+                            🌐 Visit Website
+                        </a>
+                    </div>
+
+                    <div class="chat-section mt-3">
+                        <div class="input-group">
+                            <input type="text" id="question-@university.Id" class="form-control"
+                                   placeholder="Ask AI about this university...">
+                            <div class="input-group-append">
+                                <button class="btn btn-outline-success" onclick="askQuestion(@university.Id)">
+                                    🤖 Ask AI
+                                </button>
+                            </div>
+                        </div>
+                        <div id="chat-response-@university.Id" class="mt-2"></div>
+                    </div>
+                </div>
+            </div>
+        }
+    }
+</div>
+
+@section Scripts {
+    <script>
+        async function getExpenseAnalysis(universityId) {
+            const responseElement = document.getElementById(`chat-response-${universityId}`);
+            responseElement.innerHTML = '<div class="alert alert-warning">💰 Analyzing expenses...</div>';
+
+            try {
+                const response = await fetch(`/University/GetExpenseAnalysis?universityId=${universityId}`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    }
+                });
+                const data = await response.json();
+
+                if (data.error) {
+                    responseElement.innerHTML = `<div class="alert alert-danger">${data.error}</div>`;
+                } else {
+                    responseElement.innerHTML = `<div class="alert alert-info"><strong>💰 Expense Analysis:</strong><br>${data.analysis}</div>`;
+                }
+            } catch (error) {
+                responseElement.innerHTML = `<div class="alert alert-danger">Error: ${error.message}</div>`;
+            }
+        }
+
+        async function askQuestion(universityId) {
+            const questionInput = document.getElementById(`question-${universityId}`);
+            const question = questionInput.value.trim();
+            const responseElement = document.getElementById(`chat-response-${universityId}`);
+
+            if (!question) {
+                responseElement.innerHTML = '<div class="alert alert-warning">Please enter a question</div>';
+                return;
+            }
+
+            responseElement.innerHTML = '<div class="alert alert-warning">🤖 Thinking...</div>';
+            questionInput.disabled = true;
+
+            try {
+                const response = await fetch(`/University/AskQuestion?universityId=${universityId}&question=${encodeURIComponent(question)}`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    }
+                });
+                const data = await response.json();
+
+                if (data.error) {
+                    responseElement.innerHTML = `<div class="alert alert-danger">${data.error}</div>`;
+                } else {
+                    responseElement.innerHTML =
+                        `<div class="alert alert-success">
+                            <strong>❓ Your Question:</strong> ${question}<br><br>
+                            <strong>🤖 AI Answer:</strong> ${data.answer}
+                         </div>`;
+                }
+            } catch (error) {
+                responseElement.innerHTML = `<div class="alert alert-danger">Error: ${error.message}</div>`;
+            } finally {
+                questionInput.disabled = false;
+                questionInput.value = '';
+            }
+        }
+    </script>
+}
