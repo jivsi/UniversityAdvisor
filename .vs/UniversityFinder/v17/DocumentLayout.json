@@ -1,0 +1,313 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|c:\\users\\defaultuser0\\source\\repos\\universityfinder\\universityfinder\\migrations\\20251007192620_newupd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|solutionrelative:universityfinder\\migrations\\20251007192620_newupd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|c:\\users\\defaultuser0\\source\\repos\\universityfinder\\universityfinder\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|solutionrelative:universityfinder\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|c:\\users\\defaultuser0\\source\\repos\\universityfinder\\universityfinder\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|solutionrelative:universityfinder\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|c:\\users\\defaultuser0\\source\\repos\\universityfinder\\universityfinder\\universityfinder.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|solutionrelative:universityfinder\\universityfinder.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|c:\\users\\defaultuser0\\source\\repos\\universityfinder\\universityfinder\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|solutionrelative:universityfinder\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|c:\\users\\defaultuser0\\source\\repos\\universityfinder\\universityfinder\\views\\home\\searchresults.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|solutionrelative:universityfinder\\views\\home\\searchresults.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|c:\\users\\defaultuser0\\source\\repos\\universityfinder\\universityfinder\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|solutionrelative:universityfinder\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|c:\\users\\defaultuser0\\source\\repos\\universityfinder\\universityfinder\\controllers\\universitiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|solutionrelative:universityfinder\\controllers\\universitiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|c:\\users\\defaultuser0\\source\\repos\\universityfinder\\universityfinder\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|solutionrelative:universityfinder\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|c:\\users\\defaultuser0\\source\\repos\\universityfinder\\universityfinder\\services\\openaichatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|solutionrelative:universityfinder\\services\\openaichatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|c:\\users\\defaultuser0\\source\\repos\\universityfinder\\universityfinder\\services\\iaichatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|solutionrelative:universityfinder\\services\\iaichatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|c:\\users\\defaultuser0\\source\\repos\\universityfinder\\universityfinder\\services\\universityapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|solutionrelative:universityfinder\\services\\universityapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|c:\\users\\defaultuser0\\source\\repos\\universityfinder\\universityfinder\\services\\iuniversityapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|solutionrelative:universityfinder\\services\\iuniversityapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|c:\\users\\defaultuser0\\source\\repos\\universityfinder\\universityfinder\\models\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|solutionrelative:universityfinder\\models\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|c:\\users\\defaultuser0\\source\\repos\\universityfinder\\universityfinder\\models\\searchquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|solutionrelative:universityfinder\\models\\searchquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|c:\\users\\defaultuser0\\source\\repos\\universityfinder\\universityfinder\\models\\university.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|solutionrelative:universityfinder\\models\\university.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|c:\\users\\defaultuser0\\source\\repos\\universityfinder\\universityfinder\\views\\universities\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|solutionrelative:universityfinder\\views\\universities\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|c:\\users\\defaultuser0\\source\\repos\\universityfinder\\universityfinder\\migrations\\20251007185720_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFF11689-45B3-4CA6-B22F-569E79A28226}|UniversityFinder\\UniversityFinder.csproj|solutionrelative:universityfinder\\migrations\\20251007185720_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20251007192620_newUpd.cs",
+              "DocumentMoniker": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Migrations\\20251007192620_newUpd.cs",
+              "RelativeDocumentMoniker": "UniversityFinder\\Migrations\\20251007192620_newUpd.cs",
+              "ToolTip": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Migrations\\20251007192620_newUpd.cs",
+              "RelativeToolTip": "UniversityFinder\\Migrations\\20251007192620_newUpd.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:26:20.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IAIChatService.cs",
+              "DocumentMoniker": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Services\\IAIChatService.cs",
+              "RelativeDocumentMoniker": "UniversityFinder\\Services\\IAIChatService.cs",
+              "ToolTip": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Services\\IAIChatService.cs",
+              "RelativeToolTip": "UniversityFinder\\Services\\IAIChatService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:18:32.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "UniversityFinder\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "UniversityFinder\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:00:01.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UniversitiesController.cs",
+              "DocumentMoniker": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Controllers\\UniversitiesController.cs",
+              "RelativeDocumentMoniker": "UniversityFinder\\Controllers\\UniversitiesController.cs",
+              "ToolTip": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Controllers\\UniversitiesController.cs",
+              "RelativeToolTip": "UniversityFinder\\Controllers\\UniversitiesController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAuwEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:10:05.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "UniversityFinder\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "UniversityFinder\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T19:04:52.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SearchResults.cshtml",
+              "DocumentMoniker": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Views\\Home\\SearchResults.cshtml",
+              "RelativeDocumentMoniker": "UniversityFinder\\Views\\Home\\SearchResults.cshtml",
+              "ToolTip": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Views\\Home\\SearchResults.cshtml",
+              "RelativeToolTip": "UniversityFinder\\Views\\Home\\SearchResults.cshtml",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAqwIMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T19:11:15.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Program.cs",
+              "RelativeDocumentMoniker": "UniversityFinder\\Program.cs",
+              "ToolTip": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Program.cs",
+              "RelativeToolTip": "UniversityFinder\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAuwCwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T18:52:07.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UniversityFinder.csproj",
+              "DocumentMoniker": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\UniversityFinder.csproj",
+              "RelativeDocumentMoniker": "UniversityFinder\\UniversityFinder.csproj",
+              "ToolTip": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\UniversityFinder.csproj",
+              "RelativeToolTip": "UniversityFinder\\UniversityFinder.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-07T18:51:08.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "UniversityFinder\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "UniversityFinder\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAwwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T18:53:39.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UniversityApiService.cs",
+              "DocumentMoniker": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Services\\UniversityApiService.cs",
+              "RelativeDocumentMoniker": "UniversityFinder\\Services\\UniversityApiService.cs",
+              "ToolTip": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Services\\UniversityApiService.cs",
+              "RelativeToolTip": "UniversityFinder\\Services\\UniversityApiService.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAuwGUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:24:18.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OpenAIChatService.cs",
+              "DocumentMoniker": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Services\\OpenAIChatService.cs",
+              "RelativeDocumentMoniker": "UniversityFinder\\Services\\OpenAIChatService.cs",
+              "ToolTip": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Services\\OpenAIChatService.cs",
+              "RelativeToolTip": "UniversityFinder\\Services\\OpenAIChatService.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAuwH4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:24:43.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\appsettings.json",
+              "RelativeDocumentMoniker": "UniversityFinder\\appsettings.json",
+              "ToolTip": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\appsettings.json",
+              "RelativeToolTip": "UniversityFinder\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-07T18:51:17.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IUniversityApiService.cs",
+              "DocumentMoniker": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Services\\IUniversityApiService.cs",
+              "RelativeDocumentMoniker": "UniversityFinder\\Services\\IUniversityApiService.cs",
+              "ToolTip": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Services\\IUniversityApiService.cs",
+              "RelativeToolTip": "UniversityFinder\\Services\\IUniversityApiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:19:01.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ChatMessage.cs",
+              "DocumentMoniker": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Models\\ChatMessage.cs",
+              "RelativeDocumentMoniker": "UniversityFinder\\Models\\ChatMessage.cs",
+              "ToolTip": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Models\\ChatMessage.cs",
+              "RelativeToolTip": "UniversityFinder\\Models\\ChatMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:07:58.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SearchQuery.cs",
+              "DocumentMoniker": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Models\\SearchQuery.cs",
+              "RelativeDocumentMoniker": "UniversityFinder\\Models\\SearchQuery.cs",
+              "ToolTip": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Models\\SearchQuery.cs",
+              "RelativeToolTip": "UniversityFinder\\Models\\SearchQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:07:41.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Views\\Universities\\Details.cshtml",
+              "RelativeDocumentMoniker": "UniversityFinder\\Views\\Universities\\Details.cshtml",
+              "ToolTip": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Views\\Universities\\Details.cshtml",
+              "RelativeToolTip": "UniversityFinder\\Views\\Universities\\Details.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAAAuwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T19:13:31.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "University.cs",
+              "DocumentMoniker": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Models\\University.cs",
+              "RelativeDocumentMoniker": "UniversityFinder\\Models\\University.cs",
+              "ToolTip": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Models\\University.cs",
+              "RelativeToolTip": "UniversityFinder\\Models\\University.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:07:19.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20251007185720_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Migrations\\20251007185720_InitialCreate.cs",
+              "RelativeDocumentMoniker": "UniversityFinder\\Migrations\\20251007185720_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\defaultuser0\\source\\repos\\UniversityFinder\\UniversityFinder\\Migrations\\20251007185720_InitialCreate.cs",
+              "RelativeToolTip": "UniversityFinder\\Migrations\\20251007185720_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T18:57:20.889Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
